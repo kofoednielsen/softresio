@@ -44,7 +44,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.09
+          "chance": 1.07
         }
       ]
     },
@@ -73,7 +73,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.53
+          "chance": 1.21
         }
       ]
     },
@@ -104,7 +104,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 5.25
+          "chance": 4.34
         }
       ]
     },
@@ -135,7 +135,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.09
+          "chance": 1.0
         }
       ]
     },
@@ -166,7 +166,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.2
+          "chance": 1.21
         }
       ]
     },
@@ -197,7 +197,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.62
+          "chance": 2.99
         }
       ]
     },
@@ -228,7 +228,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.62
+          "chance": 2.56
         }
       ]
     },
@@ -259,7 +259,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.77
+          "chance": 0.78
         }
       ]
     },
@@ -288,7 +288,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.66
+          "chance": 0.5
         }
       ]
     },
@@ -317,7 +317,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.55
+          "chance": 0.64
         }
       ]
     },
@@ -346,7 +346,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.31
+          "chance": 1.07
         }
       ]
     },
@@ -377,7 +377,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 4.04
+          "chance": 3.84
         }
       ]
     },
@@ -406,7 +406,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.77
+          "chance": 0.92
         }
       ]
     },
@@ -435,7 +435,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.42
+          "chance": 1.21
         }
       ]
     },
@@ -466,7 +466,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.98
+          "chance": 0.78
         }
       ]
     },
@@ -495,7 +495,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.33
+          "chance": 0.64
         }
       ]
     },
@@ -524,7 +524,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.33
+          "chance": 0.43
         }
       ]
     },
@@ -553,36 +553,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.33
-        }
-      ]
-    },
-    {
-      "id": 12717,
-      "name": "Plans: Lionheart Helm",
-      "quality": 4,
-      "icon": "inv_scroll_05.jpg",
-      "tooltip": "",
-      "slots": [],
-      "types": [
-        "Blacksmithing Plans"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 10184,
-          "bossId": 1,
-          "chance": 0.11
+          "chance": 0.5
         }
       ]
     },
@@ -611,7 +582,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.87
+          "chance": 0.78
         }
       ]
     },
@@ -640,7 +611,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.33
+          "chance": 0.28
         }
       ]
     },
@@ -671,7 +642,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.95
+          "chance": 3.13
         }
       ]
     },
@@ -702,7 +673,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.42
+          "chance": 1.21
         }
       ]
     },
@@ -733,7 +704,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.31
+          "chance": 1.64
         }
       ]
     },
@@ -764,7 +735,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.84
+          "chance": 3.56
         }
       ]
     },
@@ -795,7 +766,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.83
+          "chance": 3.34
         }
       ]
     },
@@ -826,7 +797,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.84
+          "chance": 2.63
         }
       ]
     },
@@ -857,7 +828,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 8.85
+          "chance": 8.89
         }
       ]
     },
@@ -888,7 +859,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 7.87
+          "chance": 7.82
         }
       ]
     },
@@ -919,7 +890,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.39
+          "chance": 3.49
         }
       ]
     },
@@ -950,7 +921,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 7.87
+          "chance": 7.75
         }
       ]
     },
@@ -981,7 +952,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.19
+          "chance": 2.13
         }
       ]
     },
@@ -1012,7 +983,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.31
+          "chance": 1.35
         }
       ]
     },
@@ -1043,7 +1014,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.73
+          "chance": 2.99
         }
       ]
     },
@@ -1074,7 +1045,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.31
+          "chance": 2.63
         }
       ]
     },
@@ -1105,7 +1076,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.95
+          "chance": 2.49
         }
       ]
     },
@@ -1136,7 +1107,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.28
+          "chance": 2.92
         }
       ]
     },
@@ -1167,7 +1138,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.97
+          "chance": 1.78
         }
       ]
     },
@@ -1198,7 +1169,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.28
+          "chance": 3.7
         }
       ]
     },
@@ -1229,7 +1200,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.83
+          "chance": 3.63
         }
       ]
     },
@@ -1260,7 +1231,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.62
+          "chance": 3.13
         }
       ]
     },
@@ -1291,7 +1262,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.84
+          "chance": 3.2
         }
       ]
     },
@@ -1322,7 +1293,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.39
+          "chance": 3.13
         }
       ]
     },
@@ -1353,7 +1324,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.08
+          "chance": 2.2
         }
       ]
     },
@@ -1384,7 +1355,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.83
+          "chance": 3.7
         }
       ]
     },
@@ -1415,7 +1386,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.77
+          "chance": 1.0
         }
       ]
     },
@@ -1446,7 +1417,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.66
+          "chance": 0.85
         }
       ]
     },
@@ -1477,7 +1448,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.19
+          "chance": 2.13
         }
       ]
     },
@@ -1508,7 +1479,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 1.53
+          "chance": 1.56
         }
       ]
     },
@@ -1539,7 +1510,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 6.99
+          "chance": 8.04
         }
       ]
     },
@@ -1570,7 +1541,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 4.92
+          "chance": 5.19
         }
       ]
     },
@@ -1601,7 +1572,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.72
+          "chance": 3.98
         }
       ]
     },
@@ -1632,7 +1603,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 4.15
+          "chance": 4.48
         }
       ]
     },
@@ -1663,7 +1634,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 4.26
+          "chance": 4.2
         }
       ]
     },
@@ -1694,7 +1665,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 4.04
+          "chance": 3.7
         }
       ]
     },
@@ -1725,7 +1696,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 4.37
+          "chance": 4.34
         }
       ]
     },
@@ -1756,7 +1727,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.83
+          "chance": 4.27
         }
       ]
     },
@@ -1787,7 +1758,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 5.46
+          "chance": 5.33
         }
       ]
     },
@@ -1818,7 +1789,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 4.48
+          "chance": 3.77
         }
       ]
     },
@@ -1849,7 +1820,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.28
+          "chance": 3.84
         }
       ]
     },
@@ -1880,7 +1851,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 3.93
+          "chance": 4.55
         }
       ]
     },
@@ -1911,7 +1882,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 6.56
+          "chance": 6.76
         }
       ]
     },
@@ -1942,7 +1913,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.73
+          "chance": 2.92
         }
       ]
     },
@@ -1971,7 +1942,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.55
+          "chance": 0.5
         }
       ]
     },
@@ -2000,7 +1971,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.87
+          "chance": 0.64
         }
       ]
     },
@@ -2029,36 +2000,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.44
-        }
-      ]
-    },
-    {
-      "id": 14510,
-      "name": "Pattern: Bottomless Bag",
-      "quality": 3,
-      "icon": "inv_scroll_03.jpg",
-      "tooltip": "",
-      "slots": [],
-      "types": [
-        "Tailoring Patterns"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 10184,
-          "bossId": 1,
-          "chance": 0.22
+          "chance": 0.28
         }
       ]
     },
@@ -2081,7 +2023,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.33
+          "chance": 0.21
         }
       ]
     },
@@ -2110,7 +2052,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.44
+          "chance": 0.71
         }
       ]
     },
@@ -2141,7 +2083,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 11.15
+          "chance": 10.03
         }
       ]
     },
@@ -2172,7 +2114,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 9.62
+          "chance": 10.03
         }
       ]
     },
@@ -2203,7 +2145,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 4.15
+          "chance": 4.27
         }
       ]
     },
@@ -2234,7 +2176,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 5.36
+          "chance": 4.69
         }
       ]
     },
@@ -2265,7 +2207,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 7.65
+          "chance": 8.32
         }
       ]
     },
@@ -2286,7 +2228,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 20.55
+          "chance": 20.84
         }
       ]
     },
@@ -2307,7 +2249,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 9.84
+          "chance": 10.31
         }
       ]
     },
@@ -2328,7 +2270,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 25.68
+          "chance": 23.12
         }
       ]
     },
@@ -2349,7 +2291,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 8.09
+          "chance": 10.67
         }
       ]
     },
@@ -2380,7 +2322,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 9.51
+          "chance": 9.39
         }
       ]
     },
@@ -2407,7 +2349,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 42.84
+          "chance": 44.17
         }
       ],
       "faction": "horde"
@@ -2435,7 +2377,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 38.8
+          "chance": 38.26
         }
       ],
       "faction": "alliance"
@@ -2457,26 +2399,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 12.13
-        }
-      ]
-    },
-    {
-      "id": 18705,
-      "name": "Mature Black Dragon Sinew",
-      "quality": 4,
-      "icon": "spell_holy_dispelmagic.jpg",
-      "tooltip": "",
-      "slots": [],
-      "types": [],
-      "classes": [
-        "Hunter"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 10184,
-          "bossId": 1,
-          "chance": 23.5
+          "chance": 12.38
         }
       ]
     },
@@ -2507,65 +2430,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 8.52
-        }
-      ]
-    },
-    {
-      "id": 21106,
-      "name": "Draconic for Dummies",
-      "quality": 4,
-      "icon": "inv_misc_stonetablet_03.jpg",
-      "tooltip": "",
-      "slots": [],
-      "types": [
-        "Other (Miscellaneous)"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 10184,
-          "bossId": 1,
-          "chance": 1.09
-        }
-      ]
-    },
-    {
-      "id": 21108,
-      "name": "Draconic for Dummies",
-      "quality": 4,
-      "icon": "inv_misc_stonetablet_03.jpg",
-      "tooltip": "",
-      "slots": [],
-      "types": [
-        "Other (Miscellaneous)"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 10184,
-          "bossId": 1,
-          "chance": -0.11
+          "chance": 8.82
         }
       ]
     },
@@ -2594,36 +2459,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.11
-        }
-      ]
-    },
-    {
-      "id": 22390,
-      "name": "Plans: Persuader",
-      "quality": 4,
-      "icon": "inv_scroll_05.jpg",
-      "tooltip": "",
-      "slots": [],
-      "types": [
-        "Blacksmithing Plans"
-      ],
-      "classes": [
-        "Warrior",
-        "Paladin",
-        "Hunter",
-        "Rogue",
-        "Priest",
-        "Shaman",
-        "Mage",
-        "Warlock",
-        "Druid"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 10184,
-          "bossId": 1,
-          "chance": 0.11
+          "chance": 0.21
         }
       ]
     },
@@ -2644,49 +2480,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 10.71
-        }
-      ]
-    },
-    {
-      "id": 22890,
-      "name": "Tome of Frost Ward V",
-      "quality": 3,
-      "icon": "inv_misc_book_07.jpg",
-      "tooltip": "",
-      "slots": [],
-      "types": [
-        "Books"
-      ],
-      "classes": [
-        "Mage"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 10184,
-          "bossId": 1,
-          "chance": 0.98
-        }
-      ]
-    },
-    {
-      "id": 22891,
-      "name": "Grimoire of Shadow Ward IV",
-      "quality": 3,
-      "icon": "inv_misc_book_07.jpg",
-      "tooltip": "",
-      "slots": [],
-      "types": [
-        "Books"
-      ],
-      "classes": [
-        "Warlock"
-      ],
-      "dropsFrom": [
-        {
-          "npcId": 10184,
-          "bossId": 1,
-          "chance": 1.53
+          "chance": 11.24
         }
       ]
     },
@@ -2717,7 +2511,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 8.63
+          "chance": 9.25
         }
       ]
     },
@@ -2748,7 +2542,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 9.4
+          "chance": 9.82
         }
       ]
     },
@@ -2779,7 +2573,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 10.16
+          "chance": 10.31
         }
       ]
     },
@@ -2810,7 +2604,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 7.98
+          "chance": 9.17
         }
       ]
     },
@@ -2841,7 +2635,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 10.82
+          "chance": 10.38
         }
       ]
     },
@@ -2872,7 +2666,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 9.29
+          "chance": 9.17
         }
       ]
     },
@@ -2903,7 +2697,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 9.73
+          "chance": 9.46
         }
       ]
     },
@@ -2934,7 +2728,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 9.4
+          "chance": 10.03
         }
       ]
     },
@@ -2965,7 +2759,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 8.52
+          "chance": 8.25
         }
       ]
     },
@@ -2988,7 +2782,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 57.81
+          "chance": 58.39
         }
       ]
     },
@@ -3011,7 +2805,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 61.97
+          "chance": 61.1
         }
       ]
     },
@@ -3034,7 +2828,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 57.16
+          "chance": 58.32
         }
       ]
     },
@@ -3065,19 +2859,19 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 2.84
+          "chance": 3.06
         }
       ]
     },
     {
-      "id": 14509,
-      "name": "Pattern: Mooncloth Circlet",
-      "quality": 3,
-      "icon": "inv_scroll_03.jpg",
+      "id": 22390,
+      "name": "Plans: Persuader",
+      "quality": 4,
+      "icon": "inv_scroll_05.jpg",
       "tooltip": "",
       "slots": [],
       "types": [
-        "Tailoring Patterns"
+        "Blacksmithing Plans"
       ],
       "classes": [
         "Warrior",
@@ -3094,7 +2888,7 @@
         {
           "npcId": 10184,
           "bossId": 1,
-          "chance": 0.24
+          "chance": 0.04
         }
       ]
     }
