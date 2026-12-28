@@ -1,6 +1,11 @@
 import { Hono } from "hono"
 import z from "zod"
-import { diff, itemIsForFaction, removeOne } from "../shared/utils.ts"
+import {
+  diff,
+  itemIsForFaction,
+  mergeSrPluses,
+  removeOne,
+} from "../shared/utils.ts"
 import {
   Attendee,
   Character,
@@ -411,7 +416,9 @@ const getChainedSrPluses = async (raid: Raid): Promise<SrPlus[]> => {
     if (visited.has(currentId)) break // cycle guard
     visited.add(currentId)
 
-    const [result] = await sql<{ raid: Raid }[]>`select raid from raids where raid @> ${{
+    const [result] = await sql<
+      { raid: Raid }[]
+    >`select raid from raids where raid @> ${{
       id: currentId,
       deleted: false,
     } as never};`
@@ -437,7 +444,12 @@ const getChainedSrPluses = async (raid: Raid): Promise<SrPlus[]> => {
 }
 
 export const getSrPluses = async (raid: Raid): Promise<SrPlus[]> => {
-  if (raid.guildId) return await getGuildSrPluses(raid, raid.guildId)
+  if (raid.guildId) {
+    const guildSrPluses = await getGuildSrPluses(raid, raid.guildId)
+    if (!raid.previousRaidId) return guildSrPluses
+    // raids from before the guild count too, through the previous-raid link
+    return mergeSrPluses(guildSrPluses, await getChainedSrPluses(raid))
+  }
   if (raid.useSrPlus && raid.previousRaidId) {
     return await getChainedSrPluses(raid)
   }

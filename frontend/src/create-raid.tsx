@@ -91,10 +91,8 @@ export const CreateRaid = (
       alert("Missing information")
       return
     }
-    const previousRaidId = selectedGuildId
-      ? undefined
-      : parseRaidIdFromLink(previousRaidLink)
-    if (useSrPlus && !selectedGuildId && previousRaidLink && !previousRaidId) {
+    const previousRaidId = parseRaidIdFromLink(previousRaidLink)
+    if ((useSrPlus || selectedGuildId) && previousRaidLink && !previousRaidId) {
       alert("That doesn't look like a valid raid link")
       return
     }
@@ -225,9 +223,7 @@ export const CreateRaid = (
       srCount,
       time: time.toISOString(),
       selectedGuildId,
-      previousRaidId: selectedGuildId
-        ? undefined
-        : parseRaidIdFromLink(previousRaidLink),
+      previousRaidId: parseRaidIdFromLink(previousRaidLink),
     }
     return !deepEqual(a, b)
   }
@@ -456,10 +452,12 @@ export const CreateRaid = (
               />
             )
             : null}
-          <Collapse in={useSrPlus && !selectedGuildId}>
+          <Collapse in={useSrPlus || !!selectedGuildId}>
             <TextInput
               label="Previous raid link"
-              description="Paste the link of a previous raid to build SR+ priority on top of it. Leave blank to start fresh."
+              description={selectedGuildId
+                ? "Optional: paste the link of an earlier raid from before the guild to keep its SR+ history. Leave blank to use the guild's raids only."
+                : "Paste the link of a previous raid to build SR+ priority on top of it. Leave blank to start fresh."}
               placeholder="https://.../ABCDE"
               value={previousRaidLink}
               onChange={(event) =>

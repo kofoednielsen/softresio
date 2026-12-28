@@ -78,7 +78,10 @@ export const sumSrPlus = (srPluses: SrPlus[]) => {
 // WoW: Forever names are a first name and a surname ("Zae Zephyrine"), so spaces are kept
 // and each word gets a capital. A trailing space is allowed while typing; the server trims it.
 export const formatCharacterName = (characterName: string) => {
-  return characterName.toLowerCase().replace(/[^\p{L} ]/gu, "").replace(/ {2,}/g, " ")
+  return characterName.toLowerCase().replace(/[^\p{L} ]/gu, "").replace(
+    / {2,}/g,
+    " ",
+  )
     .replace(/^ /, "").replace(/(^| )\p{L}/gu, (m) => m.toUpperCase())
 }
 
@@ -125,4 +128,21 @@ export const filterInstanceFaction = (
     ...instance,
     items: instance.items.filter((item) => itemIsForFaction(item, faction)),
   }
+}
+
+// SR+ from a guild's raids plus SR+ from a chain of earlier raids (the "previous
+// raid" link). A raid that is in both only counts once per character and item.
+export const mergeSrPluses = (first: SrPlus[], second: SrPlus[]): SrPlus[] => {
+  const seen = new Set(
+    first.flatMap((p) =>
+      p.type == "raid" ? [`${p.raidId}|${p.characterName}|${p.itemId}`] : []
+    ),
+  )
+  return [
+    ...first,
+    ...second.filter((p) =>
+      p.type != "raid" ||
+      !seen.has(`${p.raidId}|${p.characterName}|${p.itemId}`)
+    ),
+  ]
 }
