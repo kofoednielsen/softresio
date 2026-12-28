@@ -4,6 +4,9 @@ import type { InfoResponse, User } from "../shared/types.ts"
 import "../css/index.css"
 import { CreateRaid } from "./create-raid.tsx"
 import { CreateGuild } from "./create-guild.tsx"
+import { GuildPage } from "./guild.tsx"
+import { GuildsPage } from "./guilds.tsx"
+import { JoinGuild } from "./join-guild.tsx"
 import { RaidElement } from "./raid.tsx"
 import { MyRaids } from "./my-raids.tsx"
 import { LootBrowser } from "./loot-browser.tsx"
@@ -72,6 +75,15 @@ function App() {
                       <Routes>
                         <Route path="/" element={<MyRaids user={user} />} />
                         <Route path="/guild/create" element={<CreateGuild />} />
+                        <Route path="/guilds" element={<GuildsPage />} />
+                        <Route
+                          path="/guild/join/:code"
+                          element={<JoinGuild />}
+                        />
+                        <Route
+                          path="/guild/:guildId"
+                          element={<GuildPage user={user} />}
+                        />
                         <Route path="/create" element={<CreateRaid />} />
                         <Route
                           path="/create/items"

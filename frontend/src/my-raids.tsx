@@ -4,6 +4,7 @@ import {
   Button,
   Group,
   Paper,
+  SegmentedControl,
   Skeleton,
   Stack,
   Text,
@@ -11,10 +12,13 @@ import {
   Tooltip,
 } from "@mantine/core"
 import { useHover } from "@mantine/hooks"
-import { NavLink, useNavigate } from "react-router"
+import { NavLink, useNavigate, useSearchParams } from "react-router"
 import type {
+  GetGuildRaidsResponse,
+  GetGuildsInResponse,
   GetInstancesResponse,
   GetMyRaidsResponse,
+  GuildInfo,
   Instance,
   Raid,
   User,
@@ -108,21 +112,35 @@ const MyRaidItem = (
 export const MyRaids = ({ user }: { user: User }) => {
   const [raidList, setRaidList] = useState<Raid[]>()
   const [instances, setInstances] = useState<Instance[]>()
+  const [guilds, setGuilds] = useState<GuildInfo[]>([])
+  const [searchParams, setSearchParams] = useSearchParams()
+  const guildId = searchParams.get("guild") || undefined
   const navigate = useNavigate()
 
   useEffect(() => {
-    fetch(`/api/raids`).then((r) => {
+    fetch("/api/guilds/all")
+      .then((r) => r.json())
+      .then((j: GetGuildsInResponse) => {
+        if (j.data) setGuilds(j.data)
+      })
+  }, [user])
+
+  // "My raids" are the raids you are in or admin; a guild tab lists every raid of that guild
+  useEffect(() => {
+    setRaidList(undefined)
+    fetch(guildId ? `/api/guild/${guildId}/raids` : `/api/raids`).then((r) => {
       return r.json()
     }).then(
-      (j: GetMyRaidsResponse) => {
+      (j: GetMyRaidsResponse | GetGuildRaidsResponse) => {
         if (j.error) {
           alert(j.error.message)
+          if (guildId) setSearchParams({})
         } else if (j.data) {
           setRaidList(j.data)
         }
       },
     )
-  }, [user])
+  }, [user, guildId])
 
   useEffect(() => {
     fetch("/api/instances")
@@ -166,6 +184,33 @@ export const MyRaids = ({ user }: { user: User }) => {
 
   return (
     <Stack>
+      {guilds.length > 0
+        ? (
+          <Group justify="space-between" wrap="nowrap">
+            <SegmentedControl
+              style={{ overflowX: "auto" }}
+              value={guildId || ""}
+              onChange={(value) =>
+                value ? setSearchParams({ guild: value }) : setSearchParams({})}
+              data={[
+                { value: "", label: "My raids" },
+                ...guilds.map((g) => ({ value: g.id, label: g.name })),
+              ]}
+            />
+            {guildId
+              ? (
+                <Button
+                  variant="default"
+                  size="xs"
+                  onClick={() => navigate(`/guild/${guildId}`)}
+                >
+                  Guild
+                </Button>
+              )
+              : null}
+          </Group>
+        )
+        : null}
       {upcomingRaids.length == 0 && pastRaids.length == 0
         ? createRaidButton
         : null}

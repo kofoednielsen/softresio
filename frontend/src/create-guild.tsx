@@ -1,4 +1,5 @@
 import { useState } from "react"
+import { useNavigate } from "react-router"
 import { Button, Paper, Stack, TextInput } from "@mantine/core"
 import type {
   CreateGuildRequest,
@@ -7,6 +8,7 @@ import type {
 
 export const CreateGuild = () => {
   const [name, setName] = useState("")
+  const navigate = useNavigate()
 
   const createGuild = () => {
     const request: CreateGuildRequest = {
@@ -21,7 +23,7 @@ export const CreateGuild = () => {
         if (j.error) {
           alert(j.error.message)
         } else {
-          alert("Guild created!")
+          navigate("/guilds")
         }
       })
   }

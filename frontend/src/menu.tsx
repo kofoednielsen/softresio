@@ -71,6 +71,16 @@ const MenuButtons = (
         variant="default"
         fullWidth={mobile}
         onClick={() => {
+          navigate("guilds")
+          closeDrawer?.()
+        }}
+      >
+        Guilds
+      </Button>
+      <Button
+        variant="default"
+        fullWidth={mobile}
+        onClick={() => {
           navigate("loot")
           closeDrawer?.()
         }}

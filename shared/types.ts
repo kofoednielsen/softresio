@@ -218,9 +218,48 @@ export interface Guild {
   id: string // uuidv4
   name: string
   owner: User
-  admins: User[]
+  admins: User[] // includes the owner
   srPlus: SrPlusManual[]
+  members?: User[] // regular members who joined with the invite link (admins are not repeated here)
+  inviteCode?: string // only guild admins can see and share it
 }
+
+export type GuildRole = "owner" | "admin" | "member"
+
+// what a guild looks like to someone in it
+export interface GuildInfo {
+  id: string
+  name: string
+  role: GuildRole // your role
+  owner: User
+  admins: User[]
+  members: User[]
+  inviteCode?: string // only sent to admins
+}
+
+export type GetGuildsInResponse = GenericResponse<GuildInfo[]>
+export type GetGuildResponse = GenericResponse<GuildInfo>
+export type GetGuildRaidsResponse = GenericResponse<Raid[]>
+
+export interface GuildInviteRequest {
+  guildId: string
+  reset?: boolean // owner only: replace the code so old links stop working
+}
+export type GuildInviteResponse = GenericResponse<GuildInfo>
+
+export interface JoinGuildRequest {
+  code: string
+}
+export type JoinGuildResponse = GenericResponse<
+  { guildId: string; name: string }
+>
+
+export interface GuildMemberRequest {
+  guildId: string
+  userId: string
+  action: "promote" | "demote" | "remove"
+}
+export type GuildMemberResponse = GenericResponse<GuildInfo>
 
 export interface SrPlusManualChangeRequest {
   guildId: string //uuidv4
