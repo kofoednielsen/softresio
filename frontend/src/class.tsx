@@ -82,7 +82,9 @@ export const ClassIcon = (
       radius={2}
       h={20}
       w={20}
-      src={`https://database.turtlecraft.gg/images/icons/medium/${icon}`}
+      src={`https://wow.zamimg.com/images/wow/icons/medium/${
+        icon.replace(/\.png$/, "")
+      }.jpg`}
     />
   )
 }

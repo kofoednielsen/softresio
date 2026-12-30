@@ -66,7 +66,36 @@ export const sumSrPlus = (srPluses: SrPlus[]) => {
   )
 }
 
+// WoW Forever names are a first and a last name, each 2-12 letters
+// (accented letters allowed), e.g. "Jaina Proudmoore".
+export const CHARACTER_NAME_WORD_MAX = 12
+export const CHARACTER_NAME_MAX = CHARACTER_NAME_WORD_MAX * 2 + 1
+
+const capitalize = (word: string) =>
+  word.charAt(0).toUpperCase() + word.slice(1).toLowerCase()
+
+// Clean up a name while it's being typed: letters only, at most two words
+// separated by a single space, each word capitalized. A trailing space is
+// kept so the user can go on to type the last name.
 export const formatCharacterName = (characterName: string) => {
-  const cleaned = characterName.toLowerCase().replace(/[^a-zA-Z]/g, "")
-  return cleaned.charAt(0).toUpperCase() + cleaned.slice(1)
+  const cleaned = characterName
+    .replace(/[^\p{L} ]/gu, "")
+    .replace(/ +/g, " ")
+    .replace(/^ /, "")
+  const [first = "", last] = cleaned.split(" ")
+  return last === undefined
+    ? capitalize(first.slice(0, CHARACTER_NAME_WORD_MAX))
+    : `${capitalize(first.slice(0, CHARACTER_NAME_WORD_MAX))} ${
+      capitalize(last.slice(0, CHARACTER_NAME_WORD_MAX))
+    }`
 }
+
+const characterNameRegex = new RegExp(
+  `^\\p{Lu}\\p{Ll}{1,${CHARACTER_NAME_WORD_MAX - 1}} \\p{Lu}\\p{Ll}{1,${
+    CHARACTER_NAME_WORD_MAX - 1
+  }}$`,
+  "u",
+)
+
+export const isValidCharacterName = (characterName: string) =>
+  characterNameRegex.test(characterName)
