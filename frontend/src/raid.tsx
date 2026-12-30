@@ -44,7 +44,7 @@ import { CopyClipboardButton, raidIdToUrl } from "./copy-clipboard-button.tsx"
 import { CreateSr } from "./create-sr.tsx"
 import { SrList } from "./sr-list.tsx"
 import { ActivityLog } from "./activity-log.tsx"
-import { rollForExport } from "./rollfor-export.ts"
+import { gargulExport } from "./gargul-export.ts"
 import useWebSocket from "react-use-websocket"
 import {
   IconCopy,
@@ -119,6 +119,7 @@ export const RaidElement = (
   const [srPluses, setSrPluses] = useState<SrPlus[]>()
   const [instance, setInstance] = useState<Instance>()
   const [instances, setInstances] = useState<Instance[]>()
+  const [gargulExportString, setGargulExportString] = useState("")
   const [exportedLast, setExportedLast] = useState<{
     attendees: Attendee[]
     hardReserves: number[]
@@ -249,6 +250,17 @@ export const RaidElement = (
   }, [raid, instances])
 
   const isAdmin = raid?.admins.some((u) => u.userId == user?.userId) || false
+
+  useEffect(() => {
+    if (!raid || !instance) return
+    let cancelled = false
+    gargulExport(raid, instance, srPluses).then((exported) => {
+      if (!cancelled) setGargulExportString(exported)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [raid, instance, srPluses])
 
   if (raid && instance && user) {
     return (
@@ -389,9 +401,9 @@ export const RaidElement = (
             </Button>
             <Group>
               <CopyClipboardButton
-                toClipboard={rollForExport(raid, srPluses)}
-                label="RollFor"
-                tooltip="Copy RollFor export"
+                toClipboard={gargulExportString}
+                label="Gargul"
+                tooltip="Copy Gargul export"
                 onClick={() =>
                   setExportedLast({
                     attendees: raid.attendees,
