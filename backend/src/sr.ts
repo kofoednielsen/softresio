@@ -1,6 +1,6 @@
 import { Hono } from "hono"
 import z from "zod"
-import { diff, removeOne } from "../shared/utils.ts"
+import { CHARACTER_NAME_MAX, diff, removeOne } from "../shared/utils.ts"
 import {
   Attendee,
   Character,
@@ -239,7 +239,7 @@ app.post("/api/srplus", async (c) => {
   const request = z
     .object({
       guildId: uuidSchema,
-      characterName: z.string().max(12).min(1),
+      characterName: z.string().max(CHARACTER_NAME_MAX).min(1),
       itemId: z.number(),
       value: z.number().min(-1000).max(1000),
     })

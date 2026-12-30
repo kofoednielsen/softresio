@@ -30,7 +30,11 @@ import {
 } from "./class.tsx"
 import { deepEqual } from "fast-equals"
 import { modals } from "@mantine/modals"
-import { formatCharacterName } from "../shared/utils.ts"
+import {
+  CHARACTER_NAME_MAX,
+  formatCharacterName,
+  isValidCharacterName,
+} from "../shared/utils.ts"
 
 export const CreateSr = (
   { instance, raid, loadRaid, user, itemPickerOpen }: {
@@ -44,6 +48,8 @@ export const CreateSr = (
   const [selectedClass, setSelectedClass] = useState<string | null>()
   const [selectedSpec, setSelectedSpec] = useState<string | null>()
   const [characterName, setCharacterName] = useState("")
+  const [characterNameFocused, setCharacterNameFocused] = useState(false)
+  const characterNameValid = isValidCharacterName(characterName)
   const [selectedItemIds, setSelectedItemIds] = useState<number[]>([])
   const [myCharacters, setMyCharacters] = useState<CharacterWithId[]>([])
 
@@ -156,7 +162,14 @@ export const CreateSr = (
         <Autocomplete
           withAsterisk={!characterName}
           value={characterName}
-          onFocus={loadCharacters} // because people are testing it and want to see their new signup
+          onFocus={() => {
+            setCharacterNameFocused(true)
+            loadCharacters() // because people are testing it and want to see their new signup
+          }}
+          onBlur={() => setCharacterNameFocused(false)}
+          error={characterName && !characterNameValid && !characterNameFocused
+            ? "Enter a first and last name"
+            : undefined}
           onChange={(value) => {
             setCharacterName(formatCharacterName(value))
           }}
@@ -167,10 +180,10 @@ export const CreateSr = (
             setCharacterName(formatCharacterName(choice.character.name))
           }}
           renderOption={renderClassSpec(myCharacters)}
-          w="200"
-          maxLength={12}
+          w="260"
+          maxLength={CHARACTER_NAME_MAX}
           label="Character name"
-          placeholder="Character name"
+          placeholder="First and last name"
           data={myCharacters.map((e) => ({
             label: e.character.name,
             value: e.id,
@@ -225,7 +238,7 @@ export const CreateSr = (
         />
         <Button
           disabled={raid.locked || !selectedClass || !selectedSpec ||
-            !characterName ||
+            !characterNameValid ||
             (selectedItemIds && (selectedItemIds.length > raid.srCount)) ||
             !srChanged()}
           onClick={(selectedItemIds.length < raid.srCount)
