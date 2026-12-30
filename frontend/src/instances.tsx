@@ -3,16 +3,9 @@ import { Title } from "@mantine/core"
 import type { Instance } from "../shared/types.ts"
 
 export const instanceOrder = [
-  "Zul'Gurub",
-  "Ruins of Ahn'Qiraj",
-  "Molten Core",
+  "Barrow Deeps",
+  "Hyjal Summit",
   "Onyxia's Lair",
-  "Lower Karazhan Halls",
-  "Blackwing Lair",
-  "Emerald Sanctum",
-  "Temple of Ahn'Qiraj",
-  "Naxxramas",
-  "Tower of Karazhan",
 ]
 
 export const renderInstance: (
