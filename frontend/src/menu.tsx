@@ -54,9 +54,6 @@ const MenuButtons = (
 
   return (
     <>
-      <Tooltip label="If you experience any issues please let us know">
-        <Badge color="orange" radius="xs">Beta</Badge>
-      </Tooltip>
       <Button
         variant="default"
         fullWidth={mobile}
